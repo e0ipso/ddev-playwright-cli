@@ -1,3 +1,5 @@
 test_env/
 node_modules/
 .claude/worktrees
+/.devcontainer/devcontainer-lock.json
+
